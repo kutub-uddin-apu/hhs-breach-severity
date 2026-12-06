@@ -1,0 +1,10 @@
+Model,Imbalance strategy,Recall,Precision,PR-AUC
+Logistic Regression,smote,0.923,0.256,0.317
+Logistic Regression,none,0.0,0.0,0.316
+Logistic Regression,class_weight,0.925,0.253,0.314
+XGBoost,smote,0.785,0.274,0.308
+XGBoost,class_weight,0.897,0.252,0.296
+Random Forest,class_weight,0.925,0.257,0.293
+Random Forest,none,0.019,0.259,0.291
+XGBoost,none,0.032,0.234,0.29
+Random Forest,smote,0.741,0.272,0.29
