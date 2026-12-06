@@ -1,0 +1,10 @@
+Model,Imbalance strategy,PR-AUC,CI low,CI high
+Logistic Regression,none,0.546,0.52,0.573
+Logistic Regression,smote,0.544,0.519,0.57
+XGBoost,class_weight,0.541,0.518,0.568
+XGBoost,smote,0.54,0.517,0.565
+Logistic Regression,class_weight,0.539,0.514,0.566
+XGBoost,none,0.537,0.514,0.563
+Random Forest,class_weight,0.534,0.511,0.559
+Random Forest,none,0.533,0.51,0.559
+Random Forest,smote,0.526,0.504,0.552
