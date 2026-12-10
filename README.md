@@ -67,3 +67,7 @@ Results may differ slightly from those shown if HHS has updated the portal since
 ## Limitations
 
 HHS records cover reported breaches affecting at least 500 individuals. They do not measure employee behavior, internal security practices or unreported incidents. The findings describe patterns among reported breaches; they do not show causation or predict the risk for a single organization.
+
+## Related project
+
+[hospital-breach-resources](https://github.com/kutub-uddin-apu/hospital-breach-resources) links the same HHS breach reports to CMS, AHRQ and USDA hospital data to study whether hospitals with fewer resources (small, rural or financially weaker hospitals) face different breaches.
